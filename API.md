@@ -1,7 +1,7 @@
 # API Descriptions
 
 ## Users
-```JSON
+```
 users { 
     id: Long {
         name: String,
@@ -12,7 +12,7 @@ users {
 ```
 
 ## Groups
-```JSON
+```
 groups {
     id: Long {
         active: Bool,
