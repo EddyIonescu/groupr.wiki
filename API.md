@@ -1,7 +1,7 @@
 # API Descriptions
 
 ## Users
-"""JSON
+```JSON
 users { 
     id: Long {
         name: String
@@ -9,4 +9,4 @@ users {
         pic: URL
     }
 }
-"""
+```
