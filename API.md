@@ -1,12 +1,12 @@
 # API Descriptions
 
 ## Users
-users {
+"""JSON
+users { 
     id: Long {
         name: String
         bio: String
         pic: URL
     }
 }
-
-
+"""
