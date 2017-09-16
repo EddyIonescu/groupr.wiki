@@ -4,9 +4,10 @@
 ```
 users { 
     id: Long {
+        uid: Long,
         name: String,
         bio: String,
-        pic: URL,
+        pic: URL
     }
 }
 ```
