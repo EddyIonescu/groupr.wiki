@@ -23,6 +23,12 @@ groups {
         numrequested: Short,
         nummatched: Short,
         description: String,
+        reactions: {
+            id: Long {
+                userID: Long,
+                liked: Boolean
+            }
+        }
     }
 }
 ```
