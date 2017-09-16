@@ -18,6 +18,7 @@ groups {
         active: Bool,
         name: String,
         creatorid: Long,
+        numhas: Short,
         numrequested: Short,
         nummatched: Short,
         description: String,
